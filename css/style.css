@@ -1,0 +1,424 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f0f4f8;
+    color: #02223F;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== НАВИГАЦИЯ ===== */
+.navbar {
+    background: #02223F;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid #E4A142;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #ffffff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-weight: 500;
+    color: #ffffff;
+    transition: color 0.2s;
+    font-size: 1rem;
+    padding: 0.25rem 0;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #E4A142;
+    border-bottom: 2px solid #E4A142;
+}
+
+/* ===== ОСНОВНОЙ КОНТЕНТ ===== */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+    flex: 1;
+}
+
+/* Главная страница - Hero секция */
+.hero {
+    text-align: center;
+    padding: 2.5rem 2rem;
+    background: linear-gradient(135deg, #2D6DA7, #02223F);
+    border-radius: 32px;
+    margin-bottom: 2rem;
+    color: white;
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    margin: 0 auto 1.5rem;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    border: 4px solid #E4A142;
+}
+
+.profile-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: white;
+}
+
+.accent {
+    color: #E4A142;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    color: rgba(255,255,255,0.9);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Карточки - цветные */
+.card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    margin: 3rem 0;
+}
+
+.card {
+    background: #2C4256;
+    border-radius: 28px;
+    padding: 1.8rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+    transition: transform 0.2s;
+    color: white;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    background: #2D6DA7;
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+    color: #E4A142;
+}
+
+.card p {
+    color: rgba(255,255,255,0.85);
+}
+
+/* ===== Страница "Обо мне" ===== */
+.page-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #02223F;
+}
+
+.page-subtitle {
+    text-align: center;
+    color: #2C4256;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.8rem;
+    margin: 2rem 0;
+}
+
+.about-card {
+    background: white;
+    border-radius: 28px;
+    padding: 1.8rem;
+    border: 1px solid #dce3e9;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.about-card:hover {
+    transform: translateY(-4px);
+    border-color: #2D6DA7;
+}
+
+.about-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #2D6DA7;
+}
+
+.about-card p {
+    color: #2C4256;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin-top: 0.5rem;
+}
+
+.skill {
+    background: #E4A142;
+    padding: 0.4rem 1rem;
+    border-radius: 60px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #02223F;
+}
+
+.about-card ul {
+    margin-left: 1.2rem;
+    color: #2C4256;
+}
+
+.about-card li {
+    margin: 0.5rem 0;
+}
+
+/* ===== Страница услуг ===== */
+.services-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin: 2rem 0;
+}
+
+.service-item {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 28px;
+    border-left: 6px solid #2D6DA7;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: all 0.2s;
+}
+
+.service-item:nth-child(even) {
+    background: #f8fafc;
+}
+
+.service-item:hover {
+    transform: translateX(6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border-left-color: #E4A142;
+}
+
+.service-item h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: #02223F;
+}
+
+.service-item p {
+    color: #2C4256;
+}
+
+/* Бонусные карточки на странице услуг */
+.small-margin {
+    margin: 2rem 0;
+}
+
+/* ===== Страница контактов ===== */
+.contact-block {
+    background: #2C4256;
+    border-radius: 32px;
+    padding: 2.5rem;
+    text-align: center;
+    margin: 2rem 0;
+    color: white;
+}
+
+.contact-block h3 {
+    color: #E4A142;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+}
+
+.contact-methods {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: rgba(255,255,255,0.1);
+    padding: 0.7rem 1.5rem;
+    border-radius: 60px;
+    transition: all 0.2s;
+}
+
+.contact-item:hover {
+    background: #E4A142;
+    transform: scale(1.02);
+}
+
+.contact-item:hover a {
+    color: #02223F;
+}
+
+.contact-icon {
+    font-size: 1.3rem;
+}
+
+.contact-item a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.contact-note {
+    background: rgba(255,255,255,0.1);
+    padding: 1rem;
+    border-radius: 32px;
+    margin-top: 1rem;
+    color: rgba(255,255,255,0.9);
+}
+
+/* ===== Общие заметки ===== */
+.info-note {
+    background: #E4A14220;
+    border-left: 4px solid #E4A142;
+    padding: 1rem;
+    border-radius: 20px;
+    margin: 2rem 0 1rem;
+    font-size: 0.9rem;
+    color: #02223F;
+    backdrop-filter: blur(4px);
+}
+
+.info-note code {
+    background: #E4A14240;
+    padding: 0.2rem 0.4rem;
+    border-radius: 8px;
+    font-family: monospace;
+    color: #02223F;
+}
+
+/* ===== Кнопки и ссылки ===== */
+a {
+    color: #2D6DA7;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #E4A142;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #02223F;
+    color: rgba(255,255,255,0.7);
+    border-top: 2px solid #E4A142;
+    margin-top: 2rem;
+}
+
+footer p {
+    color: rgba(255,255,255,0.7);
+}
+
+/* ===== ДОПОЛНИТЕЛЬНЫЕ АКЦЕНТЫ ===== */
+/* Цветная секция для цитаты или призыва (если добавите в HTML) */
+.cta-section {
+    background: #2D6DA7;
+    border-radius: 28px;
+    padding: 2rem;
+    text-align: center;
+    margin: 2rem 0;
+    color: white;
+}
+
+/* Разделители */
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #E4A142, #2D6DA7, transparent);
+    margin: 1.5rem 0;
+}
+
+/* ===== АДАПТИВ ===== */
+@media (max-width: 700px) {
+    .nav-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .hero {
+        padding: 1.5rem;
+    }
+    
+    .container {
+        padding: 0 1rem;
+    }
+    
+    .card-grid {
+        gap: 1rem;
+    }
+    
+    .contact-methods {
+        flex-direction: column;
+        align-items: center;
+    }
+}
